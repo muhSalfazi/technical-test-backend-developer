@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+
+# Environment variables & local secrets
+.env
+
+# Logs & debugging
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# OS metadata
+.DS_Store
+Thumbs.db
